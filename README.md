@@ -199,3 +199,9 @@ Top recommendations returned by the model:
 | 5 | Mission: Impossible (1996) | 64.1% |
 
 These recommendations are generated from user rating behaviour rather than movie genres or descriptions.
+
+## Author
+
+Brock Fuller
+
+Master of Artificial Intelligence – RMIT University
