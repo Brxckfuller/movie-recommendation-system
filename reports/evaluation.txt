@@ -1,0 +1,17 @@
+
+MovieLens 100K Dataset Summary
+--------------------------------
+Users: 943
+Movies: 1682
+Ratings: 100000
+Average rating: 3.53
+
+Baseline Evaluation
+--------------------------------
+Global Average RMSE: 1.1257
+
+Model Used in App
+--------------------------------
+Item-based collaborative filtering
+K-Nearest Neighbors
+Cosine similarity
