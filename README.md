@@ -2,7 +2,7 @@
 
 A movie recommendation engine built with Python, scikit-learn and Streamlit.
 
-The application recommends similar movies using **item-based collaborative filtering** on the MovieLens 100K dataset. Rather than relying on genres or plot descriptions, recommendations are generated from patterns in user ratings.
+The application recommends similar movies using item-based collaborative filtering on the MovieLens 100K dataset. Rather than relying on genres or plot descriptions, recommendations are generated from patterns in user ratings.
 
 This project was built to explore one of the classic approaches to recommender systems while practising machine learning, data processing and interactive application development.
 
@@ -22,7 +22,7 @@ This project was built to explore one of the classic approaches to recommender s
 
 ## Dataset
 
-This project uses the **MovieLens 100K** dataset.
+This project uses the MovieLens 100K dataset.
 
 Dataset summary:
 
