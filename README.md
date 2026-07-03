@@ -110,22 +110,54 @@ movie-recommendation-system/
 
 ## Running the project
 
-Install the required packages:
+These commands should be run from the project root folder.
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Brxckfuller/movie-recommendation-system.git
+cd movie-recommendation-system
+```
+
+### 2. Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Train the recommendation model:
+### 3. Confirm the dataset is included
+
+The MovieLens 100K files should already be included here:
+
+```text
+data/u.data
+data/u.item
+```
+
+### 4. Train the recommendation model
 
 ```bash
 python src/train.py
 ```
 
-Launch the Streamlit application:
+This creates the saved recommendation files inside:
+
+```text
+models/
+```
+
+### 5. Run the Streamlit app
 
 ```bash
 streamlit run app/streamlit_app.py
+```
+
+The app will open in your browser. Select a movie title and the system will return similar movies using item-based collaborative filtering.
+
+### 6. Optional: run tests
+
+```bash
+pytest
 ```
 
 ---
